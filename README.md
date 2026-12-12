@@ -28,3 +28,7 @@ Copy a skill folder into a Codex-compatible skills directory or keep it in a pro
 ## Who this is for
 
 Business owners, operations teams, agencies, service businesses, e-commerce teams, property and field-service operators, and growing companies that need their systems to work together.
+
+## License
+
+[MIT](LICENSE)
